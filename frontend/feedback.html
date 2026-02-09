@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Submit Feedback</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="feedback-page">
+ <div class="feedback-card">
+ <h2>Submit Feedback</h2>
+
+  <!-- ✅ FORM -->
+  <form id="feedbackForm">
+    <textarea
+      id="feedback"
+      placeholder="Enter your feedback"
+      rows="4"
+    ></textarea>
+
+    <select id="category">
+      <option value="">Select category</option>
+      <option value="Appreciation">Appreciation</option>
+      <option value="Suggestion">Suggestion</option>
+      <option value="Complaint">Complaint</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+
+  <p id="msg" class="message"></p>
+
+  <h3>My Feedback History</h3>
+  <ul id="myFeedbacks"></ul>
+</div>
+
+
+  <script src="js/feedback.js"></script>
+</body>
+
+
+</html>

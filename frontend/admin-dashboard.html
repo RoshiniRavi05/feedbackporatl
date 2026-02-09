@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="dashboard">
+
+  <!-- HEADER -->
+  <header class="dashboard-header">
+    <h1>Admin Dashboard</h1>
+
+    <select id="filter">
+      <option value="All">All</option>
+      <option value="Appreciation">Appreciation</option>
+      <option value="Suggestion">Suggestion</option>
+      <option value="Complaint">Complaint</option>
+    </select>
+  </header>
+
+  <!-- STATS -->
+  <section class="stats-row">
+    <div class="stat-card" id="total">Total: 0</div>
+    <div class="stat-card">Appreciation: <span id="app">0</span></div>
+    <div class="stat-card">Suggestion: <span id="sug">0</span></div>
+    <div class="stat-card">Complaint: <span id="com">0</span></div>
+  </section>
+
+  <!-- FEEDBACK LIST -->
+  <section class="feedback-section">
+    <h2>Feedback List</h2>
+    <ul id="feedbackList"></ul>
+  </section>
+
+  <script src="js/adminDashboard.js"></script>
+</body>
+</html>

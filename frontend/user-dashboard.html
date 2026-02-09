@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard">
+
+  <!-- HEADER -->
+  <header class="dashboard-header">
+    <h1>👤 User Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <!-- STATS -->
+  <section class="stats-row">
+    <div class="cardBox">Total<br><span id="total">0</span></div>
+    <div class="cardBox">Pending<br><span id="pending">0</span></div>
+    <div class="cardBox">Resolved<br><span id="resolved">0</span></div>
+  </section>
+
+  <!-- SUBMIT FEEDBACK -->
+  <section class="feedback-section">
+    <h2>Submit Feedback</h2>
+
+    <textarea id="feedback" placeholder="Enter your feedback"></textarea>
+
+    <select id="category">
+      <option value="">Select category</option>
+      <option value="Appreciation">Appreciation</option>
+      <option value="Suggestion">Suggestion</option>
+      <option value="Complaint">Complaint</option>
+    </select>
+
+    <button onclick="submitFeedback()">Submit</button>
+    <p id="msg" class="message"></p>
+  </section>
+
+  <!-- FEEDBACK HISTORY -->
+  <section class="feedback-section">
+    <h2>My Feedback History</h2>
+    <ul id="myFeedbacks"></ul>
+  </section>
+
+  <script src="js/userDashboard.js"></script>
+</body>
+
+</html>
